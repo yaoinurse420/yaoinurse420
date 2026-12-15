@@ -20,6 +20,8 @@
       </details>
       <td rowspan="3" align="left">
         img maybe
+        <br>
+        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=paw-prints&extraCount=1500">
       </td>
     </td>
   </tr>
