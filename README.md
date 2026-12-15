@@ -1,12 +1,28 @@
-<div align="left"> text </div>
+<div align="center"> text </div>
+<div align="center">
 <table>
   <tr>
-    <td>
+    <td rowspan="1" align="left">
       name name txttxt
       <br>
       txt txt txt txt txt
       <br>
       txt txt txttxt txt txt
     </td>
+    <td>
+      <details>
+        <summary>hello</summary>
+        txt txt  txt txt
+      </details>
+      <details>
+        <summary>bye</summary>
+        txt txt  txt txt
+      </details>
+      <td rowspan="3" align="left">
+        img maybe
+      </td>
+    </td>
   </tr>
 </table>
+  <div align="center"> img </div>
+<div align="center"> quote quot quoteeee </div>
