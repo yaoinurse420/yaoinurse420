@@ -28,9 +28,9 @@
         <br>
         struggle reading people, and 
         <br>
-        i react fast on
+        i react fast on anything bad.
         <br>
-        anything bad. Mentally unstbl, 
+        Mentally unstbl, iwec,
         <br>
         i may appear blunt nd rude
         <br>
