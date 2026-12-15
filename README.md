@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="400">
+  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="200">
 
 <table>
   <tr>
