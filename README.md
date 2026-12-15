@@ -2,7 +2,7 @@
 <div align="center">
 
 <br>
-  ᧔♡᧓
+<img src="https://readme-typing-svg.demolab.com?font=Protest+Revolution&size=20&duration=3000&pause=100&color=f6b2be&background=f6b2be600&width=435&lines=A+place+that+is+so+pure+so+dirty+and+raw;In+the+bed+all+day;bed+all+day;bed+all+day;Fucking+and+fighting+on;Its+our+paradise+and+its+our+war+zone." alt="Typing SVG" />
 <table>
   <tr>
      <td rowspan="3" align="center"> 
