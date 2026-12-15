@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="200">
+  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="250">
 
 <table>
   <tr>
@@ -37,6 +37,6 @@
   </tr>
 </table>
   <div align="center">
-  <img src="https://github.com/yaoinurse420/yaoinurse420/blob/96ebeeffbd43d9b61d0f574d62d5b612e0f85251/New%20Project%20255%20%5B39C956B%5D./assets/demo.gif" width="500" alt="demo")
+  <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif")
   </div>
-<div align="center"> im so done with readmes wtf is happenins </div>
+<div align="center"> im so done with readmes wtf is happenins THERES SUPPOSED TO BE A GIF ABOVE THIS. </div>
