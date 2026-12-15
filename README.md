@@ -23,7 +23,7 @@
         antidepressants risperidone and beer thanks
       </details>
       <details>
-        <summary>My lovelies</summary>
+        <summary>Loves</summary>
         hi noir. youre the first one here
         <br>
         youre welcome.
