@@ -1,5 +1,7 @@
 <div align="center"> text </div>
 <div align="center">
+  <img align="left" src="filegarden" width="400">
+
 <table>
   <tr>
     <td rowspan="1" align="left">
