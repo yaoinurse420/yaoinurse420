@@ -1,13 +1,12 @@
 
 <div align="center">
   <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="200">
-
+<br>
+  view on pc
 <table>
   <tr>
      <td rowspan="3" align="center"> 
-    <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png " length="250">  
-       <br>
-        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
+    <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png" length="250">  
     </td>
     <td>
     <td rowspan="1" align="left">
