@@ -1,9 +1,15 @@
 
 <div align="center">
-  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="300">
+  <img align="left" src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" width="200">
 
 <table>
   <tr>
+     <td rowspan="3" align="center"> 
+    <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png " length="250">  
+       <br>
+        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
+    </td>
+    <td>
     <td rowspan="1" align="left">
       name name txttxt
       <br>
@@ -28,15 +34,12 @@
         <br>
         youre welcome.
       </details>
-      <td rowspan="3" align="left">
-        <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png " length="110">
-        <br>
-        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
-      </td>
     </td>
   </tr>
 </table>
   <div align="center">
   <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="400")
   </div>
-<div align="center"> lyr </div>
+<div align="center"> 
+  lyr
+</div>
