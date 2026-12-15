@@ -29,7 +29,7 @@
         youre welcome.
       </details>
       <td rowspan="3" align="left">
-        <img scr="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1104_20261215162928.png" width="150">
+        <img scr="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1104_20261215162928.png" width="110">
         <br>
         <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
       </td>
@@ -39,4 +39,4 @@
   <div align="center">
   <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="400")
   </div>
-<div align="center"> im so done with readmes wtf is happenins THERES SUPPOSED TO BE A GIF ABOVE THIS. </div>
+<div align="center"> lyr </div>
