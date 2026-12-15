@@ -8,7 +8,8 @@
      <td rowspan="3" align="center"> 
     <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png" length="250">  
     </td>
-    <td rowspan="1" align="left">
+    
+  <td rowspan="1" align="left">
       name name txttxt
       <br>
       txt txt txt txt txt
