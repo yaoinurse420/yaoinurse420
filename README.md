@@ -13,12 +13,20 @@
     </td>
     <td>
       <details>
-        <summary>hello</summary>
-        txt txt  txt txt
+        <summary>BYI</summary>
+        I am a llalhlalalallalalalalalalaa
+        <br>
+        i dont know what im doing pelase i need
+        <br>
+        mental help give me money so i can buy 
+        <br>
+        antidepressants risperidone and beer thanks
       </details>
       <details>
-        <summary>bye</summary>
-        txt txt  txt txt
+        <summary>My lovelies</summary>
+        hi noir. youre the first one here
+        <br>
+        youre welcome.
       </details>
       <td rowspan="3" align="left">
         img maybe
