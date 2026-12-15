@@ -2,7 +2,7 @@
 <div align="center">
 
 <br>
-  view on pc
+  ᧔♡᧓
 <table>
   <tr>
      <td rowspan="3" align="center"> 
@@ -24,25 +24,34 @@
   <td>
       <details>
         <summary>♡𝅼  BYI </summary>
-        I am autistic and have bpd. I struggle reading
+        I am autistic and have bpd. I 
         <br>
-        people, and i react fast on anything bad.
+        struggle reading people, and 
         <br>
-        Mentally unstbl, i may appear blunt nd rude
+        i react fast on
         <br>
-        so i apologize in advance! I try to be
+        anything bad. Mentally unstbl, 
         <br>
-        friendly i swear. Be patient.
+        i may appear blunt nd rude
         <br>
-        Atsushi is my husband! I love him.
+        so i apologize in advance! I 
         <br>
-        Not always active, i have a life.
+        try to be friendly i swear. 
+        <br> Be patient.
+        <br>
+        Atsushi is my husband! Lol
+        <br>
+        Not always active, i have a 
+        <br>
+        life.
       </details>
       <details>
         <summary>᧔♡᧓ Loves</summary>
         Noir!
         <br>
-        if u wanna b mentioned, tell me!
+        if u wanna b mentioned, 
+        <br>
+        tell me!
       </details>
     </td>
   </tr>
