@@ -12,29 +12,37 @@
     </td>
     
   <td rowspan="1" align="left">
-      name name txttxt
+      .˳͡  Fentanyl ／ Ryuu　
       <br>
-      txt txt txt txt txt
+      ♡♡♡ hethey . bpdtism
       <br>
-      txt txt txttxt txt txt
+      ˚̣ ݄ so/sx469   ͜𓏼 6w5 4w5
+    <br>
+    ꠆𓈒. .𓈒 ꠆  atsushi's angel
     </td>
     
   <td>
       <details>
-        <summary>BYI</summary>
-        I am a llalhlalalallalalalalalalaa
+        <summary>♡𝅼  BYI </summary>
+        I am autistic and have bpd. I struggle reading
         <br>
-        i dont know what im doing pelase i need
+        people, and i react fast on anything bad.
         <br>
-        mental help give me money so i can buy 
+        Mentally unstbl, i may appear blunt nd rude
         <br>
-        antidepressants risperidone and beer thanks
+        so i apologize in advance! I try to be
+        <br>
+        friendly i swear. Be patient.
+        <br>
+        Atsushi is my husband! I love him.
+        <br>
+        Not always active, i have a life.
       </details>
       <details>
-        <summary>Loves</summary>
-        hi noir. youre the first one here
+        <summary>᧔♡᧓ Loves</summary>
+        Noir!
         <br>
-        youre welcome.
+        if u wanna b mentioned, tell me!
       </details>
     </td>
   </tr>
@@ -42,6 +50,3 @@
   <div align="center">
   <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="400")
   </div>
-<div align="center"> 
-  lyr
-</div>
