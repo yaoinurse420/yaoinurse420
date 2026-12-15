@@ -1,6 +1,6 @@
-<div align="center"> text </div>
+<img src="https://file.garden/aOvxYPBe6gwrFoVB/New%20Project%20255%20%5B39C956B%5D.gif.gif">
 <div align="center">
-  <img align="left" src="filegarden" width="400">
+  <img align="left" src="wait no" width="400">
 
 <table>
   <tr>
@@ -31,7 +31,7 @@
       <td rowspan="3" align="left">
         img maybe
         <br>
-        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=paw+prints&extraCount=1500">
+        <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500">
       </td>
     </td>
   </tr>
