@@ -47,7 +47,8 @@
       </details>
       <details>
         <summary>᧔♡᧓ Loves</summary>
-        [Noir](https://github.com/chipwhisp)!
+       
+   [Noir](https://github.com/chipwhisp)
         <br>
         if u wanna b mentioned, 
         <br>
