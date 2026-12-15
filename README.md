@@ -29,7 +29,7 @@
         youre welcome.
       </details>
       <td rowspan="3" align="left">
-        <img scr="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1104_20261215162928.png" width="100">
+        <img scr="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1104_20261215162928.png" width="150">
         <br>
         <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
       </td>
