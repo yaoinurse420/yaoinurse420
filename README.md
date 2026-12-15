@@ -36,5 +36,7 @@
     </td>
   </tr>
 </table>
-  <div align="center"> <img src="https://i.postimg.cc/15CtZBpt/New-Project-255-39C956B.gif" width=350 height=350> </div>
-<div align="center"> quote quot quoteeee </div>
+  <div align="center">
+  <img src="https://github.com/yaoinurse420/yaoinurse420/blob/96ebeeffbd43d9b61d0f574d62d5b612e0f85251/New%20Project%20255%20%5B39C956B%5D./assets/demo.gif" width="500" alt="demo")
+  </div>
+<div align="center"> im so done with readmes wtf is happenins </div>
