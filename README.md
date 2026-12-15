@@ -37,6 +37,6 @@
   </tr>
 </table>
   <div align="center">
-  <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif")
+  <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="200")
   </div>
 <div align="center"> im so done with readmes wtf is happenins THERES SUPPOSED TO BE A GIF ABOVE THIS. </div>
