@@ -29,7 +29,7 @@
         youre welcome.
       </details>
       <td rowspan="3" align="left">
-        img maybe
+        <img scr="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1104_20261215162928.png" width="100">
         <br>
         <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
       </td>
@@ -37,6 +37,6 @@
   </tr>
 </table>
   <div align="center">
-  <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="200")
+  <img src="https://i.postimg.cc/kgCvSnVX/New-Project25539C956B-ezgif-com-optimize.gif" width="400")
   </div>
 <div align="center"> im so done with readmes wtf is happenins THERES SUPPOSED TO BE A GIF ABOVE THIS. </div>
