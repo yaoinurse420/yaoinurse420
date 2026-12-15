@@ -1,4 +1,4 @@
-
+<img src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" align="left" width="300">
 <div align="center">
 
 <br>
@@ -6,7 +6,9 @@
 <table>
   <tr>
      <td rowspan="3" align="center"> 
-    <img scr="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png" length="250">  
+    <img src="https://i.postimg.cc/Pdtjh1xK/Untitled1104-20261215162920.png" width="100">    
+       <br> 
+       <img src="https://hits.sh/github.com/yaoinurse420.svg?label=Kitties&extraCount=1500&color=D15D86">
     </td>
     
   <td rowspan="1" align="left">
@@ -16,7 +18,8 @@
       <br>
       txt txt txttxt txt txt
     </td>
-    <td>
+    
+  <td>
       <details>
         <summary>BYI</summary>
         I am a llalhlalalallalalalalalalaa
