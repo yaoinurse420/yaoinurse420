@@ -1,4 +1,4 @@
-<img src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" align="left" width="350">
+<img src="https://file.garden/aOvxYPBe6gwrFoVB/Untitled1105_20261215163912.png" align="left" width="320">
 <div align="center">
 
 <br>
