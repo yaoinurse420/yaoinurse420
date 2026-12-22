@@ -21,7 +21,7 @@
     ꠆𓈒. .𓈒 ꠆  atsushi's angel
     <br>
     
-  [atabook](https://arouse.atabook.org)ㅤ[fluffle](https://fluffle.cc/atsushi)ㅤ[prn](https://pronouns.cc/@owner)
+  [atabook](https://arouse.atabook.org)ㅤ[fluffle](https://fluffle.cc/atsushi)ㅤ[prn](https://pronouns.cc/@Kiss)
     
   </td>
     
