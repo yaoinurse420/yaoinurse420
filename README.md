@@ -2,7 +2,7 @@
 <div align="center">
 
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Protest+Revolution&size=20&duration=3000&pause=100&color=f6b2be&background=f6b2be600&width=435&lines=A+place+that+is+so+pure+so+dirty+and+raw;In+the+bed+all+day;bed+all+day;bed+all+day;Fucking+and+fighting+on;Its+our+paradise+and+its+our+war+zone." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Protest+Revolution&size=20&duration=2000&pause=500&color=f6b2be&background=f6b2be600&width=435&lines=Youre+beautiful;Youre+full+of+shit;Jesus‎‎+cross;Cotton+candy." alt="Typing SVG" />
 <table>
   <tr>
      <td rowspan="3" align="center"> 
@@ -64,4 +64,4 @@
   
   <div align="left">
     
-  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [Prns.page](https://en.pronouns.page/@BpdAkutagawa)ㅤ [Prns.cc](https://pronouns.cc/@Atsucest)ㅤ
+  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [Prns.page](https://en.pronouns.page/@Selfcest)ㅤ [Prns.cc](https://pronouns.cc/@Atsucest)ㅤ
