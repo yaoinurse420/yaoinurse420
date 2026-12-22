@@ -2,7 +2,7 @@
 <div align="center">
 
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Protest+Revolution&size=20&duration=2000&pause=500&color=f6b2be&background=f6b2be600&width=435&lines=Youre+beautiful;Youre+full+of+shit;Jesus‎‎+cross;Cotton+candy." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Protest+Revolution&size=20&duration=2000&pause=500&color=f6b2be&background=f6b2be600&width=435&lines=Youre+beautiful;Youre+full+of+shit;Jesus+cross;Cotton+candy." alt="Typing SVG" />
 <table>
   <tr>
      <td rowspan="3" align="center"> 
