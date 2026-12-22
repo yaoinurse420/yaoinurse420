@@ -64,4 +64,4 @@
   
   <div align="left">
     
-  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)ㅤ [frozi](https://frozi.lol/atsushi)
+  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [Prns.page](https://en.pronouns.page/@BpdAkutagawa)ㅤ [Prns.cc](https://pronouns.cc/@Atsucest)ㅤ
