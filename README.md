@@ -52,7 +52,7 @@
       <details>
         <summary>᧔♡᧓ Loves</summary>
        
-   [Noir](https://github.com/chipwhisp)
+   [Noir](https://github.com/chipwhisp) [Narwhal](https://github.com/candytusk)
         <br>
         if u wanna b mentioned, 
         <br>
