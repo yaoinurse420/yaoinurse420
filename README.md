@@ -37,9 +37,9 @@
         so i apologize in advance! I 
         <br>
         try to be friendly i swear. 
-        <br> Be patient.
+        <br> Atsushi is my husband!
         <br>
-        Atsushi is my husband! Lol
+        yumes dni! get away!!!
         <br>
         Not always active, i have a 
         <br>
