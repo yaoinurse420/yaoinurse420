@@ -19,7 +19,11 @@
       ˚̣ ݄ so/sx469   ͜𓏼 6w5 4w5
     <br>
     ꠆𓈒. .𓈒 ꠆  atsushi's angel
-    </td>
+    <br>
+    
+  [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)
+    
+  </td>
     
   <td>
       <details>
@@ -64,4 +68,4 @@
   
   <div align="left">
     
-  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [atabook](https://arouse.atabook.org)ㅤ [fluffle](https://fluffle.cc/atsushi)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [Prns.page](https://en.pronouns.page/@Selfcest)ㅤ [Prns.cc](https://pronouns.cc/@Atsucest)ㅤ
+  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [prns.page](https://en.pronouns.page/@Selfcest)ㅤ [prns.cc](https://pronouns.cc/@Atsucest)ㅤ
