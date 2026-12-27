@@ -68,4 +68,4 @@
   
   <div align="left">
     
-  [clrmytree](https://colormytree.me/2026/01KBBRFGZ1QDD3HZ6K62WH6YY3)ㅤ [frozi](https://frozi.lol/atsushi)ㅤ [prns.page](https://en.pronouns.page/@Selfcest)ㅤ [prns.cc](https://pronouns.cc/@Atsucest)ㅤ
+  [frozi](https://frozi.lol/atsushi)ㅤ [prns.page](https://en.pronouns.page/@Selfcest)ㅤ [prns.cc](https://pronouns.cc/@Atsucest)ㅤ
