@@ -53,6 +53,8 @@
         <summary>᧔♡᧓ Loves</summary>
        
    [Noir](https://github.com/chipwhisp) [Narwhal](https://github.com/sailorsolace) [Koda](https://github.com/pesky-birdie)
+   <br>
+   [Fiilth](https://github.com/fiilthydog)
         <br>
         if u wanna b mentioned, 
         <br>
