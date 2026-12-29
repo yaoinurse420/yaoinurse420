@@ -75,4 +75,5 @@
 </div>
 
 <img src="https://github.com/yaoinurse420/yaoinurse420/blob/953258e0e4c0cd0d87d49af1da08d02e8ec58934/Untitled1133_20261229235843.png" width="400"> <img src="https://github.com/yaoinurse420/yaoinurse420/blob/953258e0e4c0cd0d87d49af1da08d02e8ec58934/Untitled1133_20261229235828.png" width="400">
-if you think youre SOOOO right and SOOO sure, why aren't u answering me? why'd you have to delete the messages you sent with my replies? 🤣🤣🤣🤣
+<br>
+if you think youre SOOOO right and SOOO sure, why aren't u answering me? why'd you have to delete the messages you sent with my replies? 🤣🤣🤣🤣 reveal who u are ✌✌✌✌🤣🤣🤣
